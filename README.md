@@ -1,2 +1,1 @@
-# Comic-republic
-Bringing African Heroes to the World
+Just coding whatever my brother designs man.
